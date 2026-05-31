@@ -1,0 +1,49 @@
+# Generated pipeline outputs
+outputs/
+samples/
+
+# Raw downloaded datasets (re-downloadable, see docs/)
+graspxl_renders/
+objaverse_assets/
+objaverse_failed_uids.json
+objaverse_failed_uids.txt
+
+# 3D-FRONT data files (keep download.sh and readme)
+front-3d/3D-FRONT/
+front-3d/3D-FRONT-texture/
+front-3d/3D-FUTURE-model-part1/
+front-3d/__MACOSX/
+front-3d/*.zip
+
+# DART has its own .git repo; texture&accessories uploaded to R2 (see cloud-migration.md)
+# Clone via: git clone https://huggingface.co/datasets/Yuliang/DART DART
+DART/
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+
+# Third-party tools (clone separately)
+blender-bin/
+blender-runtime-5.1/
+BlenderProc/
+manopth/
+template mesh/
+
+# Rerun recordings
+*.rrd
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.eggs/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

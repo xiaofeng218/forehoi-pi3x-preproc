@@ -1,0 +1,24 @@
+{
+  "clip_cache_dir": "/mnt/2/data/dataset/ForeHOI/outputs/debug-preproc/cache_example",
+  "front_json": "/mnt/2/data/dataset/ForeHOI/front-3d/3D-FRONT/03c8c59c-ba14-4486-ba57-3cd79b7f3eb9.json",
+  "future_folder": "/mnt/2/data/dataset/ForeHOI/front-3d/3D-FUTURE-model-part1",
+  "front_texture_folder": "/mnt/2/data/dataset/ForeHOI/front-3d/3D-FRONT-texture",
+  "output_dir": "/mnt/2/data/dataset/ForeHOI/outputs/debug-preproc/minimal_example",
+  "save_debug_blend": "/mnt/2/data/dataset/ForeHOI/outputs/debug-preproc/minimal_example/debug_scene.blend",
+  "max_frames": 10,
+  "clearance_z": 0.12,
+  "camera": {
+    "width": 512,
+    "height": 512,
+    "location": [
+      1.6,
+      -1.1,
+      0.35
+    ],
+    "look_at": [
+      1.0,
+      -0.6,
+      0.0
+    ]
+  }
+}
